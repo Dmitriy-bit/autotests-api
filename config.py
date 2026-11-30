@@ -30,18 +30,13 @@ class Settings(BaseSettings):
     test_data: TestDataConfig
     http_client: HTTPClientConfig
     allure_results_dir: DirectoryPath
-    os_info: str
-    python_version: str
 
     @classmethod
     def initialize(cls) -> Self:
         allure_results_dir = DirectoryPath("./allure-results")
         allure_results_dir.mkdir(exist_ok=True)  # Создаём папку "allure-results", если её нет.
 
-        os_info = f'{platform.system()}, {platform.release()}'  # Название и версия ОС.
-        python_version = f'{sys.version}'  # Версия интерпретатора Python.
-
-        return Settings(allure_results_dir=allure_results_dir, os_info=os_info, python_version=python_version)
+        return Settings(allure_results_dir=allure_results_dir)
 
 
 settings = Settings.initialize()
