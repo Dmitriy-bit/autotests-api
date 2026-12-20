@@ -1,8 +1,7 @@
-import platform
-import sys
+from typing import Self
+
 from pydantic import BaseModel, HttpUrl, FilePath, DirectoryPath
 from pydantic_settings import BaseSettings, SettingsConfigDict
-from typing import Self
 
 
 class HTTPClientConfig(BaseModel):
