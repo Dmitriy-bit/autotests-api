@@ -1,0 +1,25 @@
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_LOGGER:event_hooks.py:27 Make GET request to http://localhost:8000/api/v1/exercises?courseId=d6f14e5c-493c-4332-a7cc-a624f2d9044d
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/exercises?courseId=d6f14e5c-493c-4332-a7cc-a624f2d9044d
+INFO     BASE_ASSERTIONS:base.py:18 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:87 Check get exercises response
+INFO     BASE_ASSERTIONS:base.py:71 Check that length of "exercises" equals 1
+INFO     EXERCISES_ASSERTIONS:exercises.py:46 Check exercise
+INFO     BASE_ASSERTIONS:base.py:36 Check that "id" equals to b885c499-6fb9-45a1-ac09-263fbce92ec1
+INFO     BASE_ASSERTIONS:base.py:36 Check that "title" equals to Woman stock forget growth.
+INFO     BASE_ASSERTIONS:base.py:36 Check that "course_id" equals to d6f14e5c-493c-4332-a7cc-a624f2d9044d
+INFO     BASE_ASSERTIONS:base.py:36 Check that "max_score" equals to 54
+INFO     BASE_ASSERTIONS:base.py:36 Check that "min_score" equals to 11
+INFO     BASE_ASSERTIONS:base.py:36 Check that "order_index" equals to 50
+INFO     BASE_ASSERTIONS:base.py:36 Check that "description" equals to High walk turn employee history cover. Man against size political option prevent increase sometimes. Phone rate executive bad popular yard edge.
+INFO     BASE_ASSERTIONS:base.py:36 Check that "estimated_time" equals to 1 week
+INFO     SCHEMA_ASSERTIONS:schema.py:19 Validate JSON schema

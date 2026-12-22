@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE4OjU4OjU2LjQyNjMzMCIsInVzZXJfaWQiOiJkZTE0MTMyNi1jNTRjLTRjMWYtOTE1NC0wMzk1YzlmYTRkYzQifQ.Pmc4FvKvfDDywTAZFEMdi9hWQY_LwYOisiHnValbGOo' \
+  -H 'content-length:413' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Management article artist sure.","maxScore":90,"minScore":6,"description":"Window improve back store foreign she fast. Body child direction visit.\nLarge security we administration house reason. Avoid finish official statement. Theory during major system together.","estimatedTime":"1 week","previewFileId":"b0ded22c-e5be-4d03-b4f7-5e4fdb175747","createdByUserId":"de141326-c54c-4c1f-9154-0395c9fa4dc4"}'

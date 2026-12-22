@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE4OjU4OjU1Ljg3MDU2OCIsInVzZXJfaWQiOiJkYzA2ODMyYi05YjZmLTQxM2QtODhjNi0xNzE1MzRjZmFiYmQifQ.qjgQb6y2SgCOIZZB35Vl2sdyODwT948RLgPeidR4nGA' \
+  -H 'content-length:370' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Know skill imagine table arrive pretty difficult.","maxScore":62,"minScore":6,"description":"Charge assume lead couple open. Read less play toward.\nCut party increase reduce focus. No probably lawyer either must win arm.","estimatedTime":"1 week","previewFileId":"d6dc48d5-0215-493a-9615-a1a649ff7e3e","createdByUserId":"dc06832b-9b6f-413d-88c6-171534cfabbd"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE4OjU4OjU0Ljg2MDg4MCIsInVzZXJfaWQiOiJiZmZmNDA3Mi1jMWZlLTQyZWEtYTg2MC1hNmNkM2NiM2Y3ZjMifQ.E43nr1Y7w-ygcG5d0tEZ5gIDvO13t2wxb3-JpZ52s4c' \
+  -H 'content-length:286' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Meet decision different painting fact.","courseId":"4e18b87f-69a7-4460-b17a-169377a89b13","maxScore":93,"minScore":5,"orderIndex":59,"description":"Glass large it offer. Size other true expect safe.\nMrs help beyond up each law. Learn stand a event.","estimatedTime":"2 week"}'

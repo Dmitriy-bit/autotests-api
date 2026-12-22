@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/a46cbe98-955c-4c72-ba9f-1601c29778b1' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE4OjU4OjU1LjYzMTgxMCIsInVzZXJfaWQiOiJiNzFkOWZlNi1hMzhmLTQzYWUtODBjNC0yZGZhNDY3NzI2ZmIifQ.plzU0OaEjBbgO2T34V82J5XNXUoIW43ElGCoiDKUKhI' \
+  -H 'content-length:312' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Family shoulder step discover month may.","maxScore":95,"minScore":17,"orderIndex":63,"description":"Summer similar themselves forward. Business stay religious much particular before speak. Man month wait nature force their six road. Board pretty mention health we best cost.","estimatedTime":"7 week"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE4OjU4OjUzLjg1NDE5OSIsInVzZXJfaWQiOiJmYTEwNWJlNS04MzY2LTRjOTgtYTZlNy1jMjM1YTlmY2U3YmYifQ.knWavBJQJdkJXvKMSFlZDzi3U6Rvnohv4KPtaTEWu2Y' \
+  -H 'content-length:398' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Sit conference four draw nation.","maxScore":58,"minScore":12,"description":"Spend recognize believe white place standard. Do analysis direction near fund continue.\nExactly large step. World every easy.\nWoman tell him rock soldier local wait data.","estimatedTime":"4 week","previewFileId":"01e00b3d-f2e1-47b6-9ee8-9327c98f4d3a","createdByUserId":"fa105be5-8366-4c98-a6e7-c235a9fce7bf"}'

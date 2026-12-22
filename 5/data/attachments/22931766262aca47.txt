@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE4OjU4OjU0LjYyMjAxOCIsInVzZXJfaWQiOiIxZmUxNDAzMy00YmNhLTQ1YjItYmQzNS1jN2Q5YWQxM2VjMDEifQ.pM-XPDqFVTu9-9gg-PKcaOJ3a_1hCKy1OBvChPZC6oY' \
+  -H 'content-length:342' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Budget expect trade charge floor foot learn.","maxScore":58,"minScore":24,"description":"It same involve hair theory seven. Set across thought set call become heavy those. Her painting success.","estimatedTime":"9 week","previewFileId":"c682141b-004a-405b-801a-37853ab4806d","createdByUserId":"1fe14033-4bca-45b2-bd35-c7d9ad13ec01"}'

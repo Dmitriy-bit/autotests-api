@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE4OjU4OjU2Ljk1MDg2OSIsInVzZXJfaWQiOiIwM2MzZmUwZC00ZjUxLTQ5ZDUtOTA3My0zOWNlODIwYWE1ODQifQ.f6Lk1Zyjo2Gp8Q-eNWiHzP4AqJNlr_pASpGO3dJiTvo' \
+  -H 'content-length:318' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Woman stock forget growth.","courseId":"d6f14e5c-493c-4332-a7cc-a624f2d9044d","maxScore":54,"minScore":11,"orderIndex":50,"description":"High walk turn employee history cover. Man against size political option prevent increase sometimes. Phone rate executive bad popular yard edge.","estimatedTime":"1 week"}'

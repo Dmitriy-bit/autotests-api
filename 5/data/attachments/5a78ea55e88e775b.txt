@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/69a10072-33f0-4143-a21f-4cedaf574ff6' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE4OjU4OjUzLjM1NDE1OCIsInVzZXJfaWQiOiI3NTk0YWI5Ni00MjczLTQ1MmItODdjYi05YzYzMTNjMjY5YmQifQ.375C2pf36pkx2Gw9U1gtsFMLRHSOZypzW4n8XE6D33U' \
+  -H 'content-length:332' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Significant name election it cell study value throw.","maxScore":82,"minScore":3,"description":"Challenge authority show.\nCause day despite resource though light. Sea capital laugh according beautiful.\nReady movement good against serve. Team market toward child argue meet. Treat field speech.","estimatedTime":"4 week"}'
