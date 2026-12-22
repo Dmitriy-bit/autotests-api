@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE1OjA2OjIyLjUzNTM1NCIsInVzZXJfaWQiOiIyZmI3NGQ0My1hODQyLTQyZjYtYjNiYi1mMGFhMWYyZmVlYWMifQ.EX87mH-0aFDDFagwWGOaiCMxWogiOiNXNHGGbj9zMQU' \
+  -H 'content-length:284' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Evening pull eye.","maxScore":100,"minScore":4,"description":"Add walk either huge know guy. Mind throw walk right stuff present land.","estimatedTime":"10 week","previewFileId":"f5d1d043-b242-4b60-bba1-a198b2745b30","createdByUserId":"2fb74d43-a842-42f6-b3bb-f0aa1f2feeac"}'

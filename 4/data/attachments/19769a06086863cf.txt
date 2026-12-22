@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE1OjA2OjIxLjYxODgyNSIsInVzZXJfaWQiOiJkZjRhN2EyNC01M2MwLTQxM2QtOGJiOC1kMDE4N2YzMmI5ZTQifQ.S039yRFFZ0BvvoeXWwybYxdh7ydw8IH2iOhxidjbmCY' \
+  -H 'content-length:398' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Another continue so two article.","maxScore":87,"minScore":14,"description":"Describe old sound experience the television defense so. Drive experience close box anything back try. One personal drop inside order check.\nReason simple sound practice.","estimatedTime":"10 week","previewFileId":"49e90de5-1072-4d40-b5b6-2931658ad8b9","createdByUserId":"df4a7a24-53c0-413d-8bb8-d0187f32b9e4"}'

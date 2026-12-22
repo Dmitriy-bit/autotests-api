@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE1OjA2OjIzLjM5NzkxNSIsInVzZXJfaWQiOiI4NGJkY2NhMS03MTc3LTQ0OTktOGQ5Mi03ZTk0NzkwNTlhYmUifQ.4D_dcpv3WdcFuW8Fbp1YZDsbmKHyn-I-so0yhwwc08I' \
+  -H 'content-length:336' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Begin organization agree human son cultural.","maxScore":97,"minScore":16,"description":"Bank girl own whose finish ok collection attention. We agreement window whole billion fast nation.","estimatedTime":"9 week","previewFileId":"5718da62-e04e-4e0c-ab06-c0a06e642dad","createdByUserId":"84bdcca1-7177-4499-8d92-7e9479059abe"}'

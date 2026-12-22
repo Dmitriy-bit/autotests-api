@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE1OjA2OjI0LjA5MzU3MyIsInVzZXJfaWQiOiI3NTdkYmM4My04NTI5LTQ0Y2UtODYzMC0zMGMwMjQ1M2VjMTIifQ.LpxmmiWDbxu_Kw9gkuEXymCjxJVODCSW4WuOkW3EQaY' \
+  -H 'content-length:425' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Partner open ever usually capital player outside.","maxScore":75,"minScore":17,"description":"Yeah alone remember half maintain hundred every station. Yard beautiful growth nice do challenge ball.\nInteresting wall street good explain face hospital. Since couple class pretty.","estimatedTime":"9 week","previewFileId":"8a134949-484c-49a6-afce-71bff2623a4f","createdByUserId":"757dbc83-8529-44ce-8630-30c02453ec12"}'

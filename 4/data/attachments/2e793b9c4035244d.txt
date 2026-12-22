@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/203d28b5-d412-49f5-8006-a707f54fd0ef' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIyVDE1OjA2OjIxLjYxODgyNSIsInVzZXJfaWQiOiJkZjRhN2EyNC01M2MwLTQxM2QtOGJiOC1kMDE4N2YzMmI5ZTQifQ.S039yRFFZ0BvvoeXWwybYxdh7ydw8IH2iOhxidjbmCY' \
+  -H 'content-length:264' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Him set society eye teach.","maxScore":89,"minScore":6,"description":"Them money myself scene free. Push both threat. Meeting bar investment Republican.\nRate lead any east fact radio house. Bad any base close never safe admit.","estimatedTime":"5 week"}'
