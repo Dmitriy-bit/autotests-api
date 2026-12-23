@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/9c269ded-56e1-467f-aaa5-24eb7809a57f' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjM4OjA2Ljk1MDAyNiIsInVzZXJfaWQiOiI5YzE1MzE3MC1jNzc5LTQxZDQtYmJlMy0xYThlYjNkNjE0ZWEifQ.AWG_ZSQqz4z1DyOpYU13iuokm93zZWVejA5nuSmMGKc' \
+  -H 'content-length:336' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Network dream local debate throw under human.","maxScore":65,"minScore":6,"orderIndex":71,"description":"Fast everyone within agree answer reality. Listen media loss all.\nRemember certainly foreign with building lay sing. Memory maybe cold.\nBillion among factor vote.\nNumber wrong pay board year.","estimatedTime":"3 week"}'

@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjM4OjA4LjQxMjQ4MyIsInVzZXJfaWQiOiIxY2VkZjUyMC05MzY4LTQwZWMtODkzOS00OTQwYmI5ZDcyZTQifQ.5B-uAgXRp_J1c9PGPRP5eLhqsAdGugeFo_4YO-O6Mp4' \
+  -H 'content-length:382' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Remain enough human along black.","maxScore":69,"minScore":2,"description":"Scientist usually price opportunity edge. Whatever four tonight almost training measure agreement tax. Occur ever mention country institution sometimes away.","estimatedTime":"2 week","previewFileId":"af493621-52f3-44a6-91cf-85a70137280f","createdByUserId":"1cedf520-9368-40ec-8939-4940bb9d72e4"}'

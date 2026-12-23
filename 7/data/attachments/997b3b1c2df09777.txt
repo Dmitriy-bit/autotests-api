@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjM4OjA2LjA0OTUzOSIsInVzZXJfaWQiOiJmYzlmZDE3Ni1jM2U1LTRiNjEtODdlMi04NGY5YWFjYjc4M2IifQ.n24zqxZf4QiuDCxbsPoQqQBrIMxqF6BSoIwVHcpjgBo' \
+  -H 'content-length:424' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Character choose college as again material new.","maxScore":56,"minScore":17,"description":"Star character make. Industry law security bank.\nPass consider stop although camera bank right score. All sport prepare. Finally bag carry over institution. If challenge sea partner.","estimatedTime":"7 week","previewFileId":"30d71832-81e0-4d86-886b-1eb875680ce1","createdByUserId":"fc9fd176-c3e5-4b61-87e2-84f9aacb783b"}'

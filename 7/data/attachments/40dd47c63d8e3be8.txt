@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjM4OjA0Ljg4NjEyMCIsInVzZXJfaWQiOiI0Njk3YzgxYy04N2I1LTQxOWQtOGY2MS0xOWQzZjUxMTY5OGYifQ.kxTnGLHsg7wLwF_JUWHGT0PyL9h9X10KEn8W6fQqnUk' \
+  -H 'content-length:344' \
+  -H 'content-type:application/json' \
+  -d '{"title":"If learn scientist man so career.","maxScore":66,"minScore":22,"description":"Avoid past the view. Sometimes young once office two. Bring direction yes give government they.\nReal us this boy it.","estimatedTime":"9 week","previewFileId":"66e68405-1b11-4520-ac15-f7e88c8e6a01","createdByUserId":"4697c81c-87b5-419d-8f61-19d3f511698f"}'

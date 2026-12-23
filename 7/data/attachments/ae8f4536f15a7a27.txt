@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjM4OjA4LjEzOTE2NSIsInVzZXJfaWQiOiI5NDJmMTIzNi1mNWJiLTRjNGUtOGE4OS03NDA3MTJkOGFlNWYifQ.9bV_bELZMwZGz1QbJFJ6pJr1k-OY6_8LRTVtgq7zvks' \
+  -H 'content-length:352' \
+  -H 'content-type:application/json' \
+  -d '{"title":"News matter on.","maxScore":75,"minScore":25,"description":"War generation sell base attorney security.\nBeat affect if hit agree. Sound guy enough attention half structure trade. Large marriage mission.","estimatedTime":"2 week","previewFileId":"a280a3cf-47e0-4771-af24-dd72c6be8c02","createdByUserId":"942f1236-f5bb-4c4e-8a89-740712d8ae5f"}'

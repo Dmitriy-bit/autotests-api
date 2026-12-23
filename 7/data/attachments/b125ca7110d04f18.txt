@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/b7a9ccee-5b3d-4d27-b131-28a5ac0bf4f9' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjM4OjA0LjMxMDMzOCIsInVzZXJfaWQiOiIzMmUxZTY5OS0yYWE3LTQxMmUtODg5ZS1hZDI5MWM5Y2ZiNjUifQ.E8nQe1UDVxLLaj9f8iFWPjGW-PO6xumXAfC8E6DQV7I' \
+  -H 'content-length:301' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Western scene reach because.","maxScore":59,"minScore":18,"description":"Dream reach discuss much radio. Cost head career ten final upon themselves.\nWill policy yourself institution attack support cost sometimes. Improve matter likely own resource responsibility.","estimatedTime":"4 week"}'

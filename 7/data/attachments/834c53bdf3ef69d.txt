@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjM4OjA3LjIyMzIxNCIsInVzZXJfaWQiOiJjMzQxNmFhYS00Mjc3LTRkNmItYWM5YS05MmI2MmVkMjY1YTQifQ.Rr4p8ThOlTqAJdD0gM4_N9dG-iUsIrzh3LPurTq7PMY' \
+  -H 'content-length:446' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Physical necessary happen popular behind always most.","maxScore":52,"minScore":10,"description":"Green song look. Among show receive husband personal station.\nDaughter law word city. Plant responsibility I finally performance surface. Talk determine effort crime improve interesting fish common.","estimatedTime":"9 week","previewFileId":"54238612-5838-4e7e-8d7c-29bb9c29264d","createdByUserId":"c3416aaa-4277-4d6b-ac9a-92b62ed265a4"}'
