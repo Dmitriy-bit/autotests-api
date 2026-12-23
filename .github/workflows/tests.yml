@@ -60,12 +60,11 @@ jobs:
           pytest -m regression --alluredir=allure-results --numprocesses 2
 
       - name: Upload allure-results
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: allure-results
           path: allure-results
-
 
 
   publish-report:
@@ -73,7 +72,7 @@ jobs:
     needs: run-tests # Запускаем только после успешного завершения run-tests
     steps:
       - name: Download allure-results
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: allure-results
           path: allure-results
