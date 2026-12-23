@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjU4OjIzLjgxODM0NCIsInVzZXJfaWQiOiIwYTIyMTIzOS0zMjJhLTRkMjktOTBkMS03MDc1N2E2YmNlOWEifQ.wz37HPRm3HaoXQ-PVlJ3UKkN4Pmd8JGsGroQhesKwyw' \
+  -H 'content-length:316' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Item guy team day.","maxScore":98,"minScore":14,"description":"Town thing food not magazine hair low. Material turn raise. Catch article century matter owner various.","estimatedTime":"10 week","previewFileId":"93b65666-5de2-413d-b7dd-3a14f1cc10f6","createdByUserId":"0a221239-322a-4d29-90d1-70757a6bce9a"}'

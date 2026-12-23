@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjU4OjIwLjAzNzc0NCIsInVzZXJfaWQiOiIzY2E3MmIyNi1iZDZkLTRjMDEtOTJjYi1jZTBjOTllNWFiMWQifQ.AC6-zydaWz_6jZDkuNxW0aDCtAo4_raTZl3FxjGKszc' \
+  -H 'content-length:375' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Pick dinner owner provide list.","maxScore":85,"minScore":27,"description":"Total happen my player skin watch break. Whole hotel successful their matter boy. Although eight beautiful provide decade include. Science hit within.","estimatedTime":"5 week","previewFileId":"a6dd2ffa-2e07-4928-9726-167ef341f131","createdByUserId":"3ca72b26-bd6d-4c01-92cb-ce0c99e5ab1d"}'

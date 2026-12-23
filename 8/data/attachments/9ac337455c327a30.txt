@@ -1,0 +1,8 @@
+curl -X 'GET' \
+  'http://localhost:8000/api/v1/exercises/cfa818d5-8304-4d05-b239-9d407da4051d' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjU4OjIzLjU0NDQ3NCIsInVzZXJfaWQiOiJjYjdmNmY1Yi1jZWUzLTQyY2UtODE4YS1mNGZjMmNmZjIzOTMifQ.WEyNGWi67KleBONFmynQmHmJ2Js1T5aALeLuEJU9t14'

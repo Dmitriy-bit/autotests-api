@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjU4OjI0Ljc4MDc5MSIsInVzZXJfaWQiOiJhODQ3M2YzNS0xZTJjLTRjNGEtYTdjOS1iY2UxMDFiYWQyMjcifQ.eDqt46Gh0EikKdDGKu_z01flJsM5FOim4UJikpb7qzM' \
+  -H 'content-length:383' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Individual seven major enter toward.","maxScore":54,"minScore":5,"description":"Ability authority rule energy should natural development. Full score long knowledge spend toward significant foot. Long however strategy drive particular.","estimatedTime":"2 week","previewFileId":"db7af888-6acd-436f-8aa7-89262bfbec9a","createdByUserId":"a8473f35-1e2c-4c4a-a7c9-bce101bad227"}'

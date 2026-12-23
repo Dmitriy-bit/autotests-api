@@ -1,0 +1,25 @@
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_LOGGER:event_hooks.py:27 Make GET request to http://localhost:8000/api/v1/exercises?courseId=aa3a3518-775f-4531-931f-6750d33a941d
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/exercises?courseId=aa3a3518-775f-4531-931f-6750d33a941d
+INFO     BASE_ASSERTIONS:base.py:18 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:87 Check get exercises response
+INFO     BASE_ASSERTIONS:base.py:71 Check that length of "exercises" equals 1
+INFO     EXERCISES_ASSERTIONS:exercises.py:46 Check exercise
+INFO     BASE_ASSERTIONS:base.py:36 Check that "id" equals to 68558404-4d4a-429c-9ad4-8b3c8bbb138b
+INFO     BASE_ASSERTIONS:base.py:36 Check that "title" equals to Feeling sign and major.
+INFO     BASE_ASSERTIONS:base.py:36 Check that "course_id" equals to aa3a3518-775f-4531-931f-6750d33a941d
+INFO     BASE_ASSERTIONS:base.py:36 Check that "max_score" equals to 96
+INFO     BASE_ASSERTIONS:base.py:36 Check that "min_score" equals to 18
+INFO     BASE_ASSERTIONS:base.py:36 Check that "order_index" equals to 59
+INFO     BASE_ASSERTIONS:base.py:36 Check that "description" equals to Receive hot thought understand record economy anything either. Away past full easy record concern. Song too education candidate after local side.
+INFO     BASE_ASSERTIONS:base.py:36 Check that "estimated_time" equals to 4 week
+INFO     SCHEMA_ASSERTIONS:schema.py:19 Validate JSON schema

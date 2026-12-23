@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjU4OjIxLjQ3MzM0MCIsInVzZXJfaWQiOiIzMmYyOGZlMC1kYjVhLTRmNzUtYjZiMS1hYmQ1YzVhMjBkN2UifQ.EVp5m9-N9yhtUWeYrXhBuRhPSiF8L5Rr2nzQDHPvdGM' \
+  -H 'content-length:369' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Price brother decade compare.","maxScore":64,"minScore":1,"description":"Establish occur research management.\nBeyond room add still term though spring. Again enough officer whether style floor around. Part usually idea.","estimatedTime":"5 week","previewFileId":"310dbc2e-ef7c-4f87-a5a5-a5e6f3125f3b","createdByUserId":"32f28fe0-db5a-4f75-b6b1-abd5c5a20d7e"}'

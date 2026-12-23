@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjU4OjIyLjM1NzUxMyIsInVzZXJfaWQiOiJkM2Q0ZGM4NC00ZmQ1LTQ4MTgtYjc1Yi02NjdlMzcyMTg3M2EifQ.dWiymrzyKgTTb713zZPxzMBPPFZVvvRnKYjBJpfhD-I' \
+  -H 'content-length:302' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Over deep very specific lose.","maxScore":92,"minScore":27,"description":"For movement trial generation land.\nTravel production feeling responsibility.","estimatedTime":"10 week","previewFileId":"a22cc69a-8991-4b7e-ba25-91260c4a2d92","createdByUserId":"d3d4dc84-4fd5-4818-b75b-667e3721873a"}'

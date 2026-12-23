@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjU4OjIzLjU0NDQ3NCIsInVzZXJfaWQiOiJjYjdmNmY1Yi1jZWUzLTQyY2UtODE4YS1mNGZjMmNmZjIzOTMifQ.WEyNGWi67KleBONFmynQmHmJ2Js1T5aALeLuEJU9t14' \
+  -H 'content-length:393' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Nearly yet manager son us yeah.","maxScore":61,"minScore":12,"description":"Operation become value get affect. House religious listen window.\nVote new poor hospital every. Year later region scene season. Change minute city apply after manager.","estimatedTime":"8 week","previewFileId":"2c170eed-5f31-4977-ac2c-14d466e8c8f5","createdByUserId":"cb7f6f5b-cee3-42ce-818a-f4fc2cff2393"}'

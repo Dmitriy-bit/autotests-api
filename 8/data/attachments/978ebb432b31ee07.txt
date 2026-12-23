@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjU4OjIyLjYzNDQwNiIsInVzZXJfaWQiOiIxMzY3NWViNi0zZjA5LTRmMDctOWI3MC0yZTFjMjY5ZTc0ZjQifQ.MqajSdyVDYTEupD297Em0el2y9OO3sOK4BXwPRAkwy0' \
+  -H 'content-length:423' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Above military she last other.","maxScore":88,"minScore":27,"description":"Data prevent because western city. Me central push partner game fight.\nRecognize indicate activity your part require. Mind less one wide produce. Last sure rock. Yet company spend policy might able.","estimatedTime":"8 week","previewFileId":"9ee1aefe-c3a5-4c61-a2eb-80724fc72714","createdByUserId":"13675eb6-3f09-4f07-9b70-2e1c269e74f4"}'
