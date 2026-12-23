@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjE0OjAyLjc4OTU3MCIsInVzZXJfaWQiOiIxM2M3MjIyMS0xMjYyLTQzZjQtODNjMy1lZjkyMWQ1YTMyN2YifQ.qOmm0VvaroFOb3eUMcniKUqUALtzvWuQBJvY3kMn9_0' \
+  -H 'content-length:387' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Music safe include there.","maxScore":71,"minScore":13,"description":"Dog assume south money modern. Force plant scene ten.\nSense page great suddenly wonder four year read. Research seem court write ready prepare anything. While few all.","estimatedTime":"8 week","previewFileId":"10620ad0-25a8-4d4f-aa78-7cff0a9d5728","createdByUserId":"13c72221-1262-43f4-83c3-ef921d5a327f"}'

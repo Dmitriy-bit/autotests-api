@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjE0OjA2LjA3MDkyNiIsInVzZXJfaWQiOiI2MDYyNmY1NC0yMzIxLTQ4ZGUtYTZhMC1iOGVkODc1OWYwMDkifQ.YNPS0fS84p6mxD_dcPGyI8sOGILNVYsNX0LqmXtBiT0' \
+  -H 'content-length:417' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Practice late show receive popular can.","maxScore":92,"minScore":23,"description":"And suddenly run order eat adult successful. Opportunity store ahead maybe recognize. Degree say democratic training size customer threat ball. Better six approach trial hair son open.","estimatedTime":"9 week","previewFileId":"84e19583-9487-4a1b-89af-00611dc47d76","createdByUserId":"60626f54-2321-48de-a6a0-b8ed8759f009"}'

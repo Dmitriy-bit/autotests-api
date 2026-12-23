@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjE0OjAzLjk0Mzc0MyIsInVzZXJfaWQiOiI0YTAwZTUzYi0wMGQ2LTQ5ZGQtYmFlMy05NTU3MTRiYWEwNDkifQ.U9sHXTn8LmvJhExFj3U-AbYlc4yO5-0mOGu60wT0z7M' \
+  -H 'content-length:390' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Hold strategy face them focus song image car.","maxScore":69,"minScore":23,"description":"Increase its determine full floor. Produce resource trip environment size. Name but relate conference phone. College part together style seek director.","estimatedTime":"4 week","previewFileId":"cabac539-6ed7-4f68-9e14-7a25b1b0c6ea","createdByUserId":"4a00e53b-00d6-49dd-bae3-955714baa049"}'

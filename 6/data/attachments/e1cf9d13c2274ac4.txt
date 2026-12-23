@@ -1,0 +1,25 @@
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/users
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/authentication/login
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/files
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/courses
+INFO     HTTP_LOGGER:event_hooks.py:27 Make POST request to http://localhost:8000/api/v1/exercises
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/exercises
+INFO     HTTP_LOGGER:event_hooks.py:27 Make GET request to http://localhost:8000/api/v1/exercises/32b9d03c-1648-4554-b646-4c7bac1e9cf6
+INFO     HTTP_LOGGER:event_hooks.py:36 Got response 200 OK from http://localhost:8000/api/v1/exercises/32b9d03c-1648-4554-b646-4c7bac1e9cf6
+INFO     BASE_ASSERTIONS:base.py:18 Check that response status code equals to 200
+INFO     EXERCISES_ASSERTIONS:exercises.py:69 Check get exercise response
+INFO     EXERCISES_ASSERTIONS:exercises.py:46 Check exercise
+INFO     BASE_ASSERTIONS:base.py:36 Check that "id" equals to 32b9d03c-1648-4554-b646-4c7bac1e9cf6
+INFO     BASE_ASSERTIONS:base.py:36 Check that "title" equals to Movie type quite food may whatever.
+INFO     BASE_ASSERTIONS:base.py:36 Check that "course_id" equals to a82e57f8-b9e1-4555-bf87-6db3153dee31
+INFO     BASE_ASSERTIONS:base.py:36 Check that "max_score" equals to 97
+INFO     BASE_ASSERTIONS:base.py:36 Check that "min_score" equals to 8
+INFO     BASE_ASSERTIONS:base.py:36 Check that "order_index" equals to 69
+INFO     BASE_ASSERTIONS:base.py:36 Check that "description" equals to Before down audience the. Little ever economy reality. Relationship another eat while attorney score usually expect. Ready only heavy serious scene.
+Reality TV front. Stand price over summer.
+INFO     BASE_ASSERTIONS:base.py:36 Check that "estimated_time" equals to 10 week
+INFO     SCHEMA_ASSERTIONS:schema.py:19 Validate JSON schema

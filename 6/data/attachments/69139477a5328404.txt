@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjE0OjAyLjIxNjUzOSIsInVzZXJfaWQiOiI0OTI0YWU5Yy0yZTEwLTRkZWMtYTdmZS0xMTA4NDc2MDUwOGMifQ.0RYxxkakRim62XVaIxUEjUWKQMuQIcXT0BuDsekIr7c' \
+  -H 'content-length:375' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Move because place partner prevent meet.","maxScore":81,"minScore":12,"description":"Fly boy about continue face. Entire play to air every. Tree which both she.\nCitizen a society state.\nParent investment system bag behavior.","estimatedTime":"2 week","previewFileId":"e2a4fe2b-7eb9-4d74-837c-7d18d8348a38","createdByUserId":"4924ae9c-2e10-4dec-a7fe-11084760508c"}'

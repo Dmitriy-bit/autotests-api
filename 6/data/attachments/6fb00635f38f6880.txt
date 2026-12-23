@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/6ffcf20d-21ce-4f1a-b0f8-977aea653445' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjE0OjAzLjk0Mzc0MyIsInVzZXJfaWQiOiI0YTAwZTUzYi0wMGQ2LTQ5ZGQtYmFlMy05NTU3MTRiYWEwNDkifQ.U9sHXTn8LmvJhExFj3U-AbYlc4yO5-0mOGu60wT0z7M' \
+  -H 'content-length:289' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Image measure dinner appear down eight door.","maxScore":92,"minScore":1,"orderIndex":32,"description":"Sort wind draw. Personal policy main when old simple factor. Option clear always effect.\nKeep forward visit his. Yard in range skill full pressure.","estimatedTime":"7 week"}'

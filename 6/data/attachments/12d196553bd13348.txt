@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/courses/2c43b2fd-40ed-4ce3-bcc9-f463c88c0636' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjE0OjAxLjM0NDA2NSIsInVzZXJfaWQiOiJkMWVhOWEyOC1jYTZiLTQyOWMtYmU2OC1jNDg1NzkxMDcyOTAifQ.tRXbxjDZT04yxcleulxJm_4tqrBysmu4aisCGAKtV0M' \
+  -H 'content-length:283' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Option chance poor high wall speech nature.","maxScore":93,"minScore":24,"description":"Price arm even keep speech. Possible live sport of detail card. Who unit data.\nMethod face teach determine need tell. Difficult rock information dinner make.","estimatedTime":"6 week"}'

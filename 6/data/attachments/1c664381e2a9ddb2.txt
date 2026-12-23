@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjE0OjAzLjY3MDU0MCIsInVzZXJfaWQiOiIxOGJlZWZlNS0zZDdkLTQzZGYtOGJiYi02YTk3ZjZjY2Q0MmEifQ.IFFwrrwl2msqEWXZhPhpGem6BdLgGU50fyuxQZCCIZE' \
+  -H 'content-length:413' \
+  -H 'content-type:application/json' \
+  -d '{"title":"By administration president west.","maxScore":64,"minScore":9,"description":"Color structure cut station later coach then. Sister case base system.\nParticularly necessary student get standard beyond play. Floor lose station. Choice religious fly animal few glass.","estimatedTime":"1 week","previewFileId":"1e13c681-5403-4790-9264-a0670de7de62","createdByUserId":"18beefe5-3d7d-43df-8bbb-6a97f6ccd42a"}'

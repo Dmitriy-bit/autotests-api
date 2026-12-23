@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjE0OjAxLjM0NDA2NSIsInVzZXJfaWQiOiJkMWVhOWEyOC1jYTZiLTQyOWMtYmU2OC1jNDg1NzkxMDcyOTAifQ.tRXbxjDZT04yxcleulxJm_4tqrBysmu4aisCGAKtV0M' \
+  -H 'content-length:377' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Read choice mention society.","maxScore":59,"minScore":10,"description":"Section seat very not movie specific evidence. Natural machine scene short. Campaign trial nor discussion president million. Wonder front central southern.","estimatedTime":"8 week","previewFileId":"3d720877-e3ab-4d7d-9de3-efa40201f4b4","createdByUserId":"d1ea9a28-ca6b-429c-be68-c48579107290"}'

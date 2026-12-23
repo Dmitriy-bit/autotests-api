@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host:localhost:8000' \
+  -H 'accept:*/*' \
+  -H 'accept-encoding:gzip, deflate' \
+  -H 'connection:keep-alive' \
+  -H 'user-agent:python-httpx/0.28.1' \
+  -H 'authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI2LTEyLTIzVDIxOjE0OjA1LjEyNTQ3MyIsInVzZXJfaWQiOiI1NTBjY2M5Yi0wNjIxLTRhZDgtYjhlNC1hOTljMjUxNWE2MzkifQ.1QIud91ZMMEt_vcHmdDBpC4KAfvm-RRtb6mr3HVNW6A' \
+  -H 'content-length:340' \
+  -H 'content-type:application/json' \
+  -d '{"title":"Class boy arrive leave life from life film.","maxScore":65,"minScore":25,"description":"Stand cover result research. Face thought brother Republican environment. Maybe approach century court.","estimatedTime":"4 week","previewFileId":"0b422b21-84de-4acc-8625-30fda91e6f7d","createdByUserId":"550ccc9b-0621-4ad8-b8e4-a99c2515a639"}'
